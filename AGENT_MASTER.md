@@ -2,7 +2,7 @@
 > **FOR AGENTS ONLY: Antigravity & Claude Code**  
 > *This document is the single source of truth for all AI agents working on BizzAR. Update this file at the end of every work session.*  
 > **Last Synchronized:** 2026-11-02  
-> **Repository Owner:** @MrCyberNaut (Arnav Sawant)  
+> **Repository Owner:** @MrCyberNaut  
 > **Current Focus:** Core AR Engine & Business Card Experience (SaaS Layer is Parked)
 
 ---

@@ -54,11 +54,11 @@
 ## Surprising Connections (you probably didn't know these)
 - `Gallery Images - SVG Placeholders (1-4.jpg)` --conceptually_related_to--> `@react-three/drei AR Patterns`  [AMBIGUOUS]
   bizzar-proto/public/gallery/1.jpg → knowledge/10-r3f-drei-ar-patterns.md
-- `Sample AR Business Card - Arnav Sawant e-cell MIT Manipal` --conceptually_related_to--> `AR Target Image Design Guide`  [INFERRED]
+- `Sample AR Business Card - MrCyberNaut e-cell MIT Manipal` --conceptually_related_to--> `AR Target Image Design Guide`  [INFERRED]
   bizzar-proto/public/card1.jpg → knowledge/17-ar-target-image-design.md
 - `BizzAR Landing Page - Next.js Server Error Screenshot` --conceptually_related_to--> `Next.js + WebAR Integration Patterns`  [INFERRED]
   landing-page.png → knowledge/18-nextjs-webar-integration.md
-- `Sample AR Business Card - Arnav Sawant e-cell MIT Manipal` --conceptually_related_to--> `Symmetry Causes AR Tracking Orientation Flip`  [INFERRED]
+- `Sample AR Business Card - MrCyberNaut e-cell MIT Manipal` --conceptually_related_to--> `Symmetry Causes AR Tracking Orientation Flip`  [INFERRED]
   bizzar-proto/public/card1.jpg → knowledge/17-ar-target-image-design.md
 - `BizzAR Prototype README` --references--> `Two Separate Rendering Environments`  [INFERRED]
   bizzar-proto/README.md → BizzAR-master-prompt.md

@@ -1,7 +1,7 @@
 ================================================================================
                     BIZZAR — PROJECT STATUS & SYSTEM EXPLAINER
 ================================================================================
-Owner: Arnav Sawant (@MrCyberNaut)
+Owner: @MrCyberNaut
 Local Time: 2026-11-02
 Status: ACTIVE — CORE AR ENGINE VERIFIED & TESTED WITH ZERO ERRORS
 Mission: Business Cards that come alive in AR (Apple-grade polish, 60fps tracking)
@@ -39,7 +39,7 @@ housed together under `D:\Projects\BizzAR-SaaS`:
      * WebGL Camera Preprocessor (glare reduction + midtone contrast + CLAHE shader)
      * Phase Correlation fallback tracker (FFT translation tracking via fft.js)
      * Modular Apple-grade mobile HUD (`ARHud.tsx`) and drawer (`ARDiagnosticsDrawer.tsx`)
-     * Dynamic multi-card profile system (Target 0: Arnav / BizzAR, Target 1: MIT E-Cell, Target 2: Inspark)
+     * Dynamic multi-card profile system (Target 0: MrCyberNaut / BizzAR, Target 1: MIT E-Cell, Target 2: Inspark)
      * 4-Panel spatial experience (`CardExperience.tsx`) with laser overlay (`CardOverlay.tsx`)
      * Interactive 3D mouse-tilt landing page (`page.tsx`) with instant QR & mobile link sharing
      * Automated Playwright E2E verification suite (`scripts/test-e2e.js`) with 0 errors
@@ -69,7 +69,7 @@ housed together under `D:\Projects\BizzAR-SaaS`:
     - Extracted `CardOverlay.tsx` (cyan/indigo animated holographic laser & glowing border)
     - Refactored `ARScene.tsx` from 593 messy lines to ~270 modular lines
 [x] Built Dynamic Multi-Target Profile System (`ar-config.ts`):
-    - Target 0: Arnav Sawant / BizzAR
+    - Target 0: MrCyberNaut / BizzAR
     - Target 1: MIT E-Cell Team
     - Target 2: Inspark 2026 Summit
     - Full backward-compatibility preserved for all legacy modules

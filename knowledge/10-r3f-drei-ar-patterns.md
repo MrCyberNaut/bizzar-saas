@@ -121,7 +121,7 @@ import { Billboard } from '@react-three/drei'
 
 // Rotates around Y-axis only (most natural for floating labels)
 <Billboard follow={true} lockX={false} lockY={true} lockZ={false}>
-  <Text fontSize={0.04}>Arnav Sawant</Text>
+  <Text fontSize={0.04}>MrCyberNaut</Text>
 </Billboard>
 ```
 

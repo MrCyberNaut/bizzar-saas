@@ -1,7 +1,7 @@
 # BizzAR — Living Research Journal: WebAR Image Tracking & Spatial Computing
 > **LIVING DOCUMENT** — *This journal records continuous computer vision research, field benchmarks, algorithmic innovations, and ecosystem intelligence for browser-native augmented reality on physical business cards.*  
 > **Repository:** `bizzar-saas` / `bizzar-proto`  
-> **Lead Researcher & Engineer:** Arnav Sawant (@MrCyberNaut)  
+> **Lead Researcher & Engineer:** @MrCyberNaut  
 > **Last Updated:** 2026-11-02  
 
 ---

@@ -421,7 +421,7 @@ Full details in knowledge/29-ar-engine-architecture-research.md
   - Upgraded `CardOverlay.tsx`: Cyan/indigo animated laser scanline with glowing gradient boundary and corner reticles that render flush atop the physical card.
   - Streamlined `ARScene.tsx`: Refactored monolithic coordinator from 593 lines down to ~270 modular lines.
 - **Dynamic Multi-Card Profile Engine (`ar-config.ts`)**:
-  - Created typed profiles for Target 0 (Arnav Sawant / BizzAR), Target 1 (MIT E-Cell Team), and Target 2 (Inspark 2026 Summit).
+  - Created typed profiles for Target 0 (MrCyberNaut / BizzAR), Target 1 (MIT E-Cell Team), and Target 2 (Inspark 2026 Summit).
   - Maintained full backwards compatibility on `CARD_CONFIG` for legacy modules (`gallery`, `video`, `model3d`, and `PANEL_TRANSFORMS.model`).
 - **Interactive Landing Page Upgrade (`src/app/page.tsx`)**:
   - Implemented interactive 3D mouse-tilt preview on the card showcase.

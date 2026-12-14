@@ -31,8 +31,8 @@ Always use the right model for the task — applies to all subagents spawned:
 ```
 d:/Projects/BizzAR-SaaS/
   AGENT_MASTER.md   ← Master technical truth across Antigravity & Claude Code
-  PROJECT_EXPLAINER.txt ← Plain-text project status for Arnav
-  PROJECT_EXPLAINER.html ← Interactive UI dashboard for Arnav
+  PROJECT_EXPLAINER.txt ← Plain-text project status for MrCyberNaut
+  PROJECT_EXPLAINER.html ← Interactive UI dashboard for MrCyberNaut
   bizzar-proto/     ← AR engine prototype (R3F + MindAR, WebGL shaders, Phase Correlation) [ACTIVE FOCUS]
   bizzar/           ← Main SaaS app (Next.js 14, Supabase, Stripe, 3D Editor) [PARKED]
   knowledge/        ← 30 Computer Vision & WebAR research papers (00-29 + PDFs)
